@@ -1,0 +1,175 @@
+{
+  "categories": [
+    {
+      "name": "ساندوتشات الشاورما",
+      "items": [
+        {
+          "id": "menu-1",
+          "name": "ساندوتش شاورما دجاج صاج",
+          "description": "شاورما دجاج سورية مع ثومية وخضار طازج",
+          "price": 45,
+          "image": "https://gimmedelicious.com/wp-content/uploads/2024/03/Chicken-Shawarma-Wraps-3.jpg",
+          "apiId": null
+        },
+        {
+          "id": "menu-2",
+          "name": "ساندوتش شاورما لحم",
+          "description": "شرائح لحم متبلة مع صوص مخصوص وخبز عربي",
+          "price": 60,
+          "image": "https://www.foxyfolksy.com/wp-content/uploads/2021/09/chicken-shawarma.jpg",
+          "apiId": null
+        },
+        {
+          "id": "menu-3",
+          "name": "ساندوتش شاورما ميكس",
+          "description": "دجاج ولحم مع بطاطس وخضروات",
+          "price": 75,
+          "image": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/9d925479-c89c-4dd1-951f-d20bc95f0d66.jpg",
+          "apiId": null
+        }
+      ]
+    },
+    {
+      "name": "ساندوتشات فراخ",
+      "items": [
+        {
+          "id": "menu-13",
+          "name": "ساندوتش دجاج بانيه",
+          "description": " دجاج بانيه مع ثومية وخضار طازج",
+          "price": 50,
+          "image": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/ed72f774-fe48-46c1-b925-ec8912d2b590.jpg",
+          "apiId": null
+        },
+        {
+          "id": "menu-14",
+          "name": "ساندوتش  فراخ ستربس",
+          "description": "شرائح فراخ ستربس متبلة مع صوص مخصوص وخبز فرنسي",
+          "price": 65,
+          "image": "https://www.foxyfolksy.com/wp-content/uploads/2021/09/chicken-shawarma.jpg",
+          "apiId": null
+        },
+        {
+          "id": "menu-15",
+          "name": "ساندوتش فراخ زنجر",
+          "description": "دجاج زنجر مع خضروات",
+          "price": 80,
+          "image": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/5e623c90-4854-420b-a78a-509d63afdd49.jpg",
+          "apiId": null
+        }
+      ]
+    },
+    {
+      "name": "وجبات الشاورما",
+      "items": [
+        {
+          "id": "menu-4",
+          "name": "وجبة شاورما دجاج مع بطاطس",
+          "description": "طبق شاورما مع بطاطس مقرمشة وسلطة ثومية",
+          "price": 95,
+          "image": "https://www.corriecooks.com/wp-content/uploads/2023/05/Chicken-Shawarma.jpg",
+          "apiId": null
+        },
+        {
+          "id": "menu-5",
+          "name": "بوكس شاورما عائلي",
+          "description": "كيلو شاورما مع بطاطس وسلطة - مناسب للأسرة",
+          "price": 350,
+          "image": "https://www.shawarmaroyale.com/wp-content/uploads/2025/05/8-1024x1024.png",
+          "apiId": null
+        },
+        {
+          "id": "menu-12",
+          "name": "بوكس شاورما دابل",
+          "description": "كيلو شاورما مع بطاطس وسلطة - مناسب للأسرة",
+          "price": 250,
+          "image": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/f8a6fb7e-9f04-4d25-881f-119ef8409508.jpg",
+          "apiId": null
+        }
+      ]
+    },
+    {
+      "name": "سندوتشات البطاطس",
+      "items": [
+        {
+          "id": "menu-6",
+          "name": "سندوتش بطاطس كلاسيك",
+          "description": "بطاطس مقلية مع صوص خاص في رغيف طازج",
+          "price": 25,
+          "image": "https://uniuneatery.com/wp-content/uploads/2022/11/fries-wrap.jpg",
+          "apiId": null
+        }
+      ]
+    },
+    {
+      "name": "الفراخ المشوية",
+      "items": [
+        {
+          "id": "menu-7",
+          "name": "وجبة ماريا فراخ",
+          "description": "صدر دجاج متبل ومشوي مع أرز وسلطة",
+          "price": 110,
+          "image": "https://www.khalty.net/cdn/shop/files/98aa5ab5d7bc17acc7d15a56507ec71e_600x.jpg?v=1745700232",
+          "apiId": null
+        }
+      ]
+    },
+    {
+      "name": "السلطات والمقبلات",
+      "items": [
+        {
+          "id": "menu-8",
+          "name": "صحن ثومية",
+          "description": "صوص ثومية سورية طريقة أصلية",
+          "price": 15,
+          "image": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/e2e3cda0-f5c3-4ffc-b9b5-6e8290c7371d.jpg",
+          "apiId": null
+        },
+        {
+          "id": "menu-9",
+          "name": "بطاطس بالثومية",
+          "description": "بطاطس مقلية مع صوص الثومية",
+          "price": 35,
+          "image": "https://mandi.adsev.com/wp-content/uploads/2024/09/%D8%A8%D8%B7%D8%A7%D8%B7%D8%B3-%D9%85%D9%82%D9%84%D9%8A%D8%A9-%D9%85%D8%B7%D8%B9%D9%85-%D8%A7%D9%84%D9%85%D8%B0%D8%A7%D9%82-%D8%A7%D9%84%D9%8A%D9%85%D9%86%D9%8A.jpg",
+          "apiId": null
+        },
+        {
+          "id": "menu-11",
+          "name": "طبق مخلل",
+          "description": "  طبق مخلل",
+          "price": 15,
+          "image": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/28d3219c-500c-439b-a8b4-ac81ae50ded0.jpg",
+          "apiId": null
+        }
+      ]
+    },
+    {
+      "name": "المشروبات",
+      "items": [
+        {
+          "id": "menu-10",
+          "name": "بيبسي 330 مل",
+          "description": "مشروب غازي بارد",
+          "price": 12,
+          "image": "https://i0.wp.com/abusamra.net/wp-content/uploads/2020/04/unnamed-4-1.jpg?fit=300%2C300&ssl=1",
+          "apiId": null
+        },
+        {
+          "id": "menu-16",
+          "name": "كوكاكولا 330 مل",
+          "description": "مشروب غازي بارد",
+          "price": 12,
+          "image": "https://albadeel.org/wp-content/uploads/2023/11/%D9%83%D9%88%D9%83%D8%A7%D9%83%D9%88%D9%84%D8%A7-Coca-Cola.jpeg",
+          "apiId": null
+        },
+        {
+          "id": "menu-17",
+          "name": "سبرايت 330 مل",
+          "description": "مشروب غازي بارد",
+          "price": 12,
+          "image": "https://www.palbazaar.com/image/cache/catalog/productimage/130127-228x228.jpg",
+          "apiId": null
+        }
+      ]
+    }
+  ]
+}
